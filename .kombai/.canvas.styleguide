@@ -1,0 +1,59 @@
+{
+  "guides": [
+    {
+      "id": "style_e8c48f0b574c",
+      "name": "Roomzy - Airbnb Inspired",
+      "tokens": {
+        "colors": {
+          "primary": "#FF385C",
+          "primary-dark": "#E00B41",
+          "on-primary": "#FFFFFF",
+          "surface": "#FFFFFF",
+          "surface-secondary": "#F7F7F7",
+          "on-surface": "#222222",
+          "on-surface-secondary": "#6A6A6A",
+          "hairline": "#DDDDDD",
+          "hairline-light": "#EBEBEB"
+        },
+        "typography": {
+          "display": {
+            "family": "Inter",
+            "size": "32px",
+            "url": "https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
+          },
+          "headline-md": {
+            "family": "Inter",
+            "size": "22px",
+            "url": "https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
+          },
+          "body-lg": {
+            "family": "Inter",
+            "size": "16px",
+            "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
+          },
+          "body-sm": {
+            "family": "Inter",
+            "size": "13px",
+            "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
+          }
+        },
+        "spacing": {
+          "sm": "8px",
+          "md": "16px",
+          "lg": "24px",
+          "xl": "48px",
+          "section": "80px"
+        },
+        "radius": {
+          "md": "12px",
+          "lg": "16px",
+          "4xl": "32px",
+          "full": "9999px"
+        }
+      },
+      "designInstructions": "# Roomzy: The Airbnb of Student & Professional Rentals\n\nRoomzy's visual identity is a \"premium editorial\" system that communicates trust, clarity, and belonging. It uses a clean white canvas (`{colors.surface}`) with near-black text (`{colors.on-surface}`) to create an approachable, high-end feel.\n\n### 1. The Search Pillar\nThe centerpiece is a pill-shaped search bar (`{radius.4xl}`) with a 48px Rausch-pink (`{colors.primary}`) search button at its anchor. It is divided by subtle vertical hairlines into \"Location\", \"Budget\", and \"Type\". On scroll, this expands into a multi-field form and then collapses back into a compact floating pill.\n\n### 2. The Carousel Rhythm\nContent follows a lateral browse-and-discover rhythm. Instead of vertical grids, use horizontally-scrolling rows for \"Popular Cities\" and \"Featured Listings\". Each row has peek-in items on the right edge to signal scrollability, bookended by 32px white circular arrows with `{colors.hairline}` borders.\n\n### 3. Listing Card Anatomy\nListing cards are borderless windows. Each features a `{radius.md}` image with a 20:19 aspect ratio. Metadata sits below the image: a semibold title at `{typography.body-sm}`, followed by secondary text at `{colors.on-surface-secondary}` for pricing and details. A Rausch-pink heart button floats at the top-right of the image.\n\n### 4. Elevation & Shapes\nUse a subtle lift strategy. Cards at rest have a pure 1px inset border (`{colors.hairline}`). Hover states and primary UI (like the search bar) use Elevation 3: `0 8px 24px rgba(0,0,0,0.10)`. All corners are rounded—from `{radius.md}` for listing images to `{radius.lg}` for modals.\n\n### 5. Signature Motifs\n- **Guest Favourite Badge:** A white pill overlay on images with a subtle shadow and bold `{typography.body-sm}` text.\n- **Glassmorphism:** Reserved for sticky panels and mobile bottom sheets to maintain context of the underlying content.\n- **Micro-interactions:** Spring-based transitions for hover states—buttons scale to 1.02x with a 450ms spring ease.\n\n### 6. Tone & Copy\nThe voice is helpful and expert. Use specific destination names (\"Stay in Koramangala\") and clear value propositions (\"Verified by Roomzy\").",
+      "created": "2026-06-04T14:41:47.749908+00:00",
+      "modified": "2026-06-04T14:41:47.749908+00:00"
+    }
+  ]
+}
