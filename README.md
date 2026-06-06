@@ -1,200 +1,406 @@
-# PGConnect — Production PG & Room Rental Platform
+# 🏠 Roomzy — AI-Powered PG, Room, Flat & Roommate Discovery Platform
 
-Full-stack platform for public launch: seeker/owner subscriptions, Razorpay payments, contact unlock monetization, bookings, reviews, Socket.IO chat, Cloudinary uploads, Google Maps, and admin panel.
+> A full-stack rental and relocation platform built to solve the real-world accommodation challenges faced by students, freshers, interns, and working professionals moving to a new city.
 
-## Stack
+---
 
-| Layer | Technology |
-|-------|------------|
-| API | Node.js, Express, TypeScript, Mongoose |
-| Frontend | Next.js 14, React, Tailwind CSS |
-| Database | MongoDB |
-| Payments | Razorpay (orders, subscriptions, webhooks, refunds) |
-| Realtime | Socket.IO |
-| Media | Cloudinary |
-| Maps | Google Maps JavaScript API |
+## 🚀 Why I Built This
 
-## Project structure
+While relocating to Noida for job opportunities, I faced several challenges:
 
+* Fake and outdated property listings
+* Unresponsive property owners
+* Expensive broker commissions
+* Difficulty finding trusted roommates
+* Lack of information about safe localities
+* Wasting time visiting unsuitable properties
+* No way to compare locations before arriving in the city
+
+Finding accommodation became harder than finding the job itself.
+
+To solve this problem, I built **Roomzy**, a platform that helps people discover, compare, communicate, and book accommodations remotely before relocation.
+
+---
+
+# 🎯 Problem Statement
+
+Every year millions of people move to cities like:
+
+* Noida
+* Bangalore
+* Pune
+* Hyderabad
+* Gurgaon
+* Mumbai
+
+for jobs, internships, education, and career opportunities.
+
+Most rental platforms only provide listings.
+
+Roomzy goes beyond listings by helping users:
+
+✅ Find verified accommodations
+
+✅ Compare localities
+
+✅ Search remotely
+
+✅ Match with compatible roommates
+
+✅ Schedule visits
+
+✅ Communicate securely
+
+✅ Complete bookings online
+
+---
+
+# ✨ Core Features
+
+## 🏘 Multi-Property Discovery
+
+Search and filter:
+
+* PGs
+* Private Rooms
+* Flats
+* Shared Accommodations
+* Roommates
+
+Advanced filtering:
+
+* Budget
+* Gender Preference
+* Occupancy
+* Furnishing Status
+* Amenities
+* Nearby Colleges
+* Nearby Offices
+
+---
+
+## 🤖 AI Room Match Engine
+
+Natural language property search:
+
+> "Find a PG near Sector 62 Noida under ₹8000"
+
+AI analyzes:
+
+* Budget compatibility
+* Location relevance
+* Semantic similarity
+* Safety factors
+* User preferences
+
+and generates intelligent match scores.
+
+---
+
+## 👥 AI Roommate Matching
+
+Compatibility-based roommate recommendations using:
+
+* Lifestyle preferences
+* Food habits
+* Budget
+* Work schedules
+* Smoking preferences
+* Personal interests
+
+---
+
+## 🌍 Relocation Assistant
+
+Helps users relocate confidently before arriving in a city.
+
+Features:
+
+* Rent comparison
+* City comparison
+* Locality insights
+* Transportation guidance
+* Relocation checklist
+* Safety information
+
+---
+
+## 🗺 Interactive Map Explorer
+
+Google Maps integration provides:
+
+* Property locations
+* Nearby metro stations
+* Colleges
+* Offices
+* Hospitals
+* Restaurants
+* Landmarks
+
+---
+
+## 💬 Real-Time Communication
+
+Powered by Socket.IO:
+
+* Instant messaging
+* Property discussions
+* Visit scheduling
+* Secure communication
+
+---
+
+## 🔓 Contact Unlock Monetization
+
+Owner details remain protected until unlock.
+
+Supports:
+
+* Free trial unlocks
+* Subscription unlocks
+* Pay-per-contact unlocks
+
+---
+
+## 📅 Booking Management System
+
+Users can:
+
+* Schedule visits
+* Reserve rooms
+* Pay booking advances
+* Track booking status
+
+Owners can:
+
+* Accept requests
+* Reject requests
+* Manage bookings
+
+---
+
+## ⭐ Review & Rating System
+
+Verified tenants can:
+
+* Leave reviews
+* Rate accommodations
+* Improve platform trust
+
+---
+
+## 📊 Owner Analytics Dashboard
+
+Owners can:
+
+* Track listing performance
+* Monitor leads
+* Analyze bookings
+* Manage properties
+* Purchase featured listings
+
+---
+
+# 💰 Revenue Model
+
+### Subscription Plans
+
+#### Seeker Plans
+
+| Plan         | Price      |
+| ------------ | ---------- |
+| Starter      | ₹99/month  |
+| Pro          | ₹299/month |
+| Premium Plus | ₹499/month |
+
+#### Owner Plans
+
+| Plan     | Price      |
+| -------- | ---------- |
+| Silver   | ₹199/month |
+| Gold     | ₹499/month |
+| Platinum | ₹999/month |
+
+### Additional Revenue Streams
+
+* Contact Unlock Fees
+* Booking Commission
+* Featured Listings
+* Advertisement Placements
+* Premium Property Promotions
+
+---
+
+# 🛠 Technology Stack
+
+| Layer                  | Technology                            |
+| ---------------------- | ------------------------------------- |
+| Frontend               | Next.js 14, React.js, Tailwind CSS    |
+| Backend                | Node.js, Express.js, TypeScript       |
+| Database               | MongoDB, Mongoose                     |
+| Authentication         | JWT Authentication                    |
+| Payments               | Razorpay                              |
+| Realtime Communication | Socket.IO                             |
+| Media Storage          | Cloudinary                            |
+| Maps & Location        | Google Maps API                       |
+| AI Layer               | Gemini Embeddings / OpenAI Embeddings |
+| Deployment             | Vercel, Railway, Render, AWS          |
+
+---
+
+# 🏗 System Architecture
+
+```text
+Client (Next.js Frontend)
+          │
+          ▼
+Express REST API
+          │
+ ┌────────┼─────────┬────────┐
+ ▼        ▼         ▼        ▼
+MongoDB Razorpay Cloudinary Socket.IO
+          │
+          ▼
+AI Recommendation Engine
+          │
+          ▼
+Room Match + Roommate Match
 ```
+
+---
+
+# 📂 Project Structure
+
+```bash
 pg-platform/
-├── backend/          # REST API + Socket.IO
-├── frontend/         # Next.js web app (includes /admin)
-├── package.json      # npm workspaces
+├── backend/
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── routes/
+│   │   ├── middleware/
+│   │   ├── services/
+│   │   ├── models/
+│   │   └── sockets/
+│
+├── frontend/
+│   ├── app/
+│   ├── components/
+│   ├── hooks/
+│   ├── lib/
+│   └── admin/
+│
+├── package.json
 └── README.md
 ```
 
-## Quick start
+---
 
-### 1. Prerequisites
+# 🔌 API Highlights
 
-- Node.js 20+
-- MongoDB 6+
-- [Razorpay](https://dashboard.razorpay.com/) account (live or test)
-- [Cloudinary](https://cloudinary.com/) account
-- Google Maps API key (Maps JavaScript API enabled)
+### Authentication
 
-### 2. Install
-
-```bash
-cd pg-platform
-npm install
+```http
+POST /api/auth/register
+POST /api/auth/login
 ```
 
-### 3. Environment
+### Listings
 
-```bash
-cp backend/.env.example backend/.env
-cp frontend/.env.example frontend/.env.local
+```http
+GET /api/listings
+POST /api/listings
+PUT /api/listings/:id
+DELETE /api/listings/:id
 ```
 
-Edit `backend/.env` and `frontend/.env.local` with your credentials.
+### AI Matching
 
-### 4. Razorpay plans (required for subscriptions)
-
-In Razorpay Dashboard → **Subscriptions → Plans**, create monthly plans:
-
-| Plan ID (notes) | Amount | Billing |
-|-----------------|--------|---------|
-| Seeker Starter | ₹99 | Monthly |
-| Seeker Pro | ₹299 | Monthly |
-| Seeker Premium Plus | ₹499 | Monthly |
-| Owner Silver | ₹199 | Monthly |
-| Owner Gold | ₹499 | Monthly |
-| Owner Platinum | ₹999 | Monthly |
-
-Copy each `plan_xxxxx` ID into `backend/.env`:
-
-```
-RAZORPAY_PLAN_SEEKER_STARTER=plan_...
-RAZORPAY_PLAN_SEEKER_PRO=plan_...
-...
+```http
+POST /api/ai/match-rooms
+GET /api/ai/recommendations
+POST /api/ai/roommate-profile
+GET /api/ai/roommate-matches
 ```
 
-### 5. Razorpay webhook
+### Payments
 
-Point webhook URL to:
-
+```http
+POST /api/payments/verify
+POST /api/payments/webhook
+POST /api/payments/subscriptions/seeker
 ```
-https://your-api-domain.com/api/payments/webhook
-```
-
-Events: `payment.captured`, `subscription.activated`, `subscription.charged`, `subscription.cancelled`.
-
-Set `RAZORPAY_WEBHOOK_SECRET` from the dashboard.
-
-### 6. Run
-
-```bash
-# Terminal 1 — API
-npm run dev -w backend
-
-# Terminal 2 — Web
-npm run dev -w frontend
-```
-
-- Web: http://localhost:3000  
-- API: http://localhost:5000  
-
-### 7. Admin
-
-Set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `backend/.env`. On first boot, an admin user is created automatically.
-
-## Monetization
-
-### Free trial (seekers)
-
-- **3 free contact unlocks** on registration  
-- Tracked in `Users.freeTrial` (used, remaining, expiry)  
-- Default expiry: 90 days (`FREE_TRIAL_DAYS`)
-
-### Seeker subscriptions
-
-| Plan | Price | Unlocks |
-|------|-------|---------|
-| Starter | ₹99/mo | 15/month |
-| Pro | ₹299/mo | Unlimited |
-| Premium Plus | ₹499/mo | Unlimited + AI match badge, priority support |
-
-### Owner subscriptions
-
-| Plan | Price | Listings |
-|------|-------|----------|
-| Free | ₹0 | 1 |
-| Silver | ₹199/mo | 10 |
-| Gold | ₹499/mo | Unlimited + featured |
-| Platinum | ₹999/mo | Unlimited + analytics dashboard |
-
-### Contact unlock
-
-Owner phone/WhatsApp are masked (`+91 XXXXXXX123`) until unlock. Flow: free trial → subscription quota → one-time Razorpay order (`CONTACT_UNLOCK_FEE_PAISE`, default ₹49).
 
 ### Bookings
 
-Seekers schedule visits or reserve rooms; optional advance payment via Razorpay. Owners accept/reject. Commission: `BOOKING_COMMISSION_PERCENT` (default 5%).
+```http
+POST /api/bookings
+GET /api/bookings
+```
 
-### Revenue streams
+---
 
-Subscriptions, contact unlock fees, booking commission, featured listings, owner plans, advertisement slots (`Advertisement` collection + admin).
+# 🗄 Database Collections
 
-## Remote Search & Relocation Mode
+* Users
+* Listings
+* Subscriptions
+* Payments
+* Transactions
+* ContactUnlocks
+* Bookings
+* Messages
+* Notifications
+* Reviews
+* Reports
+* Advertisements
+* OwnerAnalytics
 
-Core feature for users moving cities before they arrive.
+---
 
-| URL | Feature |
-|-----|---------|
-| `/relocate` | Relocation hub |
-| `/relocate/search` | Search rooms in any city + remote filters |
-| `/relocate/assistant` | AI relocation assistant |
-| `/relocate/map` | Map explorer (listings + landmarks) |
-| `/relocate/compare` | Compare rent & livability across cities |
-| `/relocate/checklist` | Documents, deposits, transport guide |
-| `/relocate/cities/[city]` | City insights (rent, safety, areas) |
+# 🚀 Production Features
 
-**API:** `GET /api/remote/search`, `POST /api/remote/smart-search`, `POST /api/remote/assistant`, `GET /api/remote/map`, `POST /api/remote/compare`, `GET /api/remote/checklist`
+✅ JWT Authentication
 
-Smart search examples: *"Rooms in Noida under ₹8000"*, *"PG near Sector 62 Noida"*, *"PG near Infosys Pune"*.
+✅ Role-Based Access Control
 
-Optional `OPENAI_API_KEY` enhances AI assistant responses.
+✅ Razorpay Payment Integration
 
-## AI Room Match & Roommate Engine
+✅ Subscription Management
 
-| URL | Feature |
-|-----|---------|
-| `/ai-match` | Natural-language room search with % match scores + reasons |
-| `/roommate` | Roommate profile + compatibility matching |
+✅ AI Recommendation Engine
 
-**API:** `POST /api/ai/match-rooms`, `GET /api/ai/recommendations`, `POST /api/ai/roommate-profile`, `GET /api/ai/roommate-matches`
+✅ Real-Time Messaging
 
-Scores are **computed dynamically** from weighted factors (budget, location, semantic similarity, metro, food, safety, user behavior) — not hardcoded.
+✅ Cloudinary Image Uploads
 
-**Embeddings:** Set `EMBEDDING_PROVIDER=gemini` + `GEMINI_API_KEY` for Gemini embeddings, or `openai` + `OPENAI_API_KEY`. Default `local` uses deterministic hashing (works offline).
+✅ Google Maps Integration
 
-## API overview
+✅ Admin Dashboard
 
-| Route | Description |
-|-------|-------------|
-| `POST /api/auth/register` | Register (+ free trial) |
-| `POST /api/contact-unlocks/unlock/:listingId` | Unlock or create order |
-| `POST /api/payments/verify` | Verify Razorpay signature |
-| `POST /api/payments/webhook` | Razorpay webhooks |
-| `POST /api/payments/subscriptions/seeker` | Create seeker subscription |
-| `GET /api/listings` | Search listings |
-| `POST /api/bookings` | Create booking |
-| `GET /api/admin/dashboard` | Admin stats |
+✅ Booking Workflow
 
-## Database collections
+✅ Analytics System
 
-Users, Listings, Subscriptions, Payments, Transactions, Bookings, Messages, Notifications, Reviews, Reports, ContactUnlocks, OwnerAnalytics, Advertisements.
+✅ Relocation Assistant
 
-## Production deployment
+---
 
-1. Set `NODE_ENV=production`  
-2. Use HTTPS for API and webhook URL  
-3. Set strong `JWT_SECRET` and Razorpay **live** keys  
-4. Build: `npm run build`  
-5. Start: `npm run start -w backend` and `npm run start -w frontend` (or deploy frontend to Vercel, API to Railway/Render/AWS)
+# 🎯 Future Roadmap
 
-## License
+* Mobile Application (Flutter / React Native)
+* AI Rental Price Prediction
+* Fraud Detection System
+* Video Property Tours
+* Multi-Language Support
+* Smart Property Verification
+* AI Voice Assistant
 
-Proprietary — configure and deploy for your product.
+---
+
+# 👨‍💻 Developer
+
+**Vaibhav Singh**
+
+Built from a real relocation experience and designed to solve accommodation challenges faced by millions of students, freshers, interns, and professionals across India.
+
+*"Helping people find the right home before they arrive in a new city."*
